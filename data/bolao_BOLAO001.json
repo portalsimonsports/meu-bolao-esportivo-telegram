@@ -5,8 +5,8 @@
   "versao_execucao": "V124_JSON_PRIVADOS_SEGURO",
   "hotfix_v124": "V124_JSON_PRIVADOS_SEGURO_DEDUP_SOMENTE_PUBLICACAO",
   "id_bolao": "BOLAO001",
-  "gerado_em": "15/12/2026 02:31:24",
-  "gerado_ts": 1797312684010,
+  "gerado_em": "22/12/2026 02:31:54",
+  "gerado_ts": 1797917514276,
   "dados": {
     "id_bolao": "BOLAO001",
     "bolaoAtual": {
@@ -59407,7 +59407,7 @@
     "totalJogosComPalpitesPublicos": 104,
     "totalPalpitesPublicos": 208,
     "meusPalpites": [],
-    "cacheAtualizadoEm": "15/12/2026 02:31:24",
+    "cacheAtualizadoEm": "22/12/2026 02:31:54",
     "copaGlobalPath": "data/copa_2026_publico.json",
     "hotfix_v124": "V124_JSON_PRIVADOS_SEGURO_DEDUP_SOMENTE_PUBLICACAO"
   },
